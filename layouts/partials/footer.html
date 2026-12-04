@@ -14,6 +14,11 @@
             <p class="funding-disclaimer has-text-white-ter">{{ .disclaimer }}</p>
           </div>
         </div>
+        {{ with $.Site.GetPage "/logo-branding" }}
+        <nav class="mt-5" aria-label="Footer">
+          <a class="has-text-white is-underlined" href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a>
+        </nav>
+        {{ end }}
       </div>
     </div>
   </div>

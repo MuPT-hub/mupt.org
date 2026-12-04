@@ -1,7 +1,8 @@
+{{- $logo := (.Site.GetPage "/logo-branding").Resources.Get "mupt-logo-outlined.svg" -}}
 <nav class="mupt-navbar" aria-label="Main navigation">
   <div class="container mupt-nav-container">
     <a class="mupt-brand" href="{{ "/" | relURL }}" aria-label="MuPT home">
-      <img src="{{ "images/logos/mupt.svg" | relURL }}" alt="" width="154" height="44">
+      <img src="{{ $logo.RelPermalink }}" alt="" width="777" height="208">
     </a>
     <button class="mupt-nav-toggle" type="button" aria-expanded="false" aria-controls="mupt-navigation" hidden>
       Menu
